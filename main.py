@@ -20,13 +20,13 @@ from googleapiclient.http import MediaFileUpload
 import edge_tts
 
 # ==== CẤU HÌNH CHUNG ====
-# ID mặc định của Sheet "Làm video ảnh 1" (dùng khi bấm Run workflow trực tiếp trên GitHub)
+# ID mặc định của Sheet "Làm video ảnh 3" (dùng khi bấm Run workflow trực tiếp trên GitHub)
 DEFAULT_SHEET_ID = (
     os.environ.get("SHEET_ID", "").strip()
-    or "1Ryj1F_XODIBCqzStAEElSp4VBH0NWPC6NhOZx-g5MVE"
+    or "11Sn7GArTjXjH7Ht1vBZiIf3nFEAj9RDuv5p_gCl9xkM"
 )
 DEFAULT_DRIVE_OUTPUT_FOLDER_ID = os.environ.get("DRIVE_OUTPUT_FOLDER_ID", "").strip()
-TEN_THU_MUC_GOC = "Video đầu ra"
+TEN_THU_MUC_GOC = "Làm video ảnh 3 - Video"
 
 GIONG_HOAI_MY = "vi-VN-HoaiMyNeural"
 GIONG_NAM_MINH = "vi-VN-NamMinhNeural"
