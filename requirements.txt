@@ -5,3 +5,4 @@ google-api-python-client
 edge-tts
 Pillow
 piper-tts
+gtts
