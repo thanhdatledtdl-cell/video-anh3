@@ -1,16 +1,16 @@
-name: Dung video anh
+name: Dung video anh 3
 
 on:
   # Apps Script gui su kien nay khi bam "Chay dung video" (hoac tick o H1)
   repository_dispatch:
     types: [new-video-row]
-  # Cho phep bam chay tay: tab Actions > Dung video anh > Run workflow
+  # Cho phep bam chay tay: tab Actions > Dung video anh 3 > Run workflow
   workflow_dispatch:
 
 # Chi chay 1 lan tai 1 thoi diem. Cac lan gui them se xep hang cho (GitHub chi giu 1 lan dang cho),
 # main.py luon quet het cac dong chua Done nen khong sot dong nao.
 concurrency:
-  group: dung-video
+  group: dung-video-anh3
   cancel-in-progress: false
 
 jobs:
